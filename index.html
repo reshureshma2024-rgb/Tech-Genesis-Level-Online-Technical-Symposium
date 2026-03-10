@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech-Genesis 2026 | Registration</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        header { text-align: center; border-bottom: 3px solid #007bff; padding-bottom: 15px; margin-bottom: 25px; }
+        h1 { color: #007bff; margin: 0; }
+        .event-info { background: #eefbff; padding: 15px; border-radius: 8px; margin-bottom: 25px; }
+        fieldset { border: 1px solid #ddd; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        legend { font-weight: bold; color: #333; padding: 0 10px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: 600; }
+        input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select, textarea {
+            width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;
+        }
+        .radio-group { display: flex; gap: 20px; align-items: center; }
+        .btn-container { text-align: center; margin-top: 20px; }
+        button { padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; font-weight: bold; transition: 0.3s; }
+        .btn-submit { background-color: #28a745; color: white; margin-right: 10px; }
+        .btn-reset { background-color: #dc3545; color: white; }
+        button:hover { opacity: 0.8; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: #fff; }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 12px; text-align: left; }
+        th { background-color: #007bff; color: white; }
+        footer { text-align: center; margin-top: 40px; font-size: 14px; color: #666; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>TECH-GENESIS 2026</h1>
+        <p>National Level Virtual Technical Symposium</p>
+    </header>
+
+    <div class="event-info">
+        <h3>Event Details</h3>
+        <p><strong>Topic:</strong> The AI & Full-Stack Revolution</p>
+        <p><strong>Date:</strong> March 25, 2026 | <strong>Time:</strong> 09:30 AM - 04:30 PM</p>
+        <p><strong>Venue:</strong> Online (Virtual Meeting Link will be shared via Email)</p>
+        <p><strong>Organizer:</strong> AdrolT Technologies Innovative Solutions Pvt LTD</p>
+    </div>
+
+    <form id="regForm">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" value="studentname.tech@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" value="+91 94444 12345" required>
+            </div>
+            <div class="form-group">
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Selection</legend>
+            <div class="form-group">
+                <label for="workshop">Select Workshop Track:</label>
+                <select id="workshop">
+                    <option value="WebDev">Full-Stack Web Development</option>
+                    <option value="AI">AI & Machine Learning</option>
+                    <option value="Cloud">Cloud Computing Seminar</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Participation Mode:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="mode" value="Online" checked> Online (Virtual)</label>
+                    <label><input type="radio" name="mode" value="Offline"> Offline (On-Campus)</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+            <div class="form-group">
+                <label for="college">College Name:</label>
+                <input type="text" id="college" placeholder="Enter your college name" required>
+            </div>
+            <div class="form-group">
+                <label for="idproof">Upload ID Proof (PDF/Image):</label>
+                <input type="file" id="idproof">
+            </div>
+            <div class="form-group">
+                <label for="comments">Any specific expectations?</label>
+                <textarea id="comments" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+                <input type="checkbox" id="declare" required>
+                <label style="display:inline;" for="declare">I confirm that the above details are correct.</label>
+            </div>
+        </fieldset>
+
+        <div class="btn-container">
+            <button type="button" class="btn-submit" onclick="submitForm()">Register Now</button>
+            <button type="reset" class="btn-reset">Reset Form</button>
+        </div>
+    </form>
+
+    <div id="participantSection">
+        <h3>Currently Registered Participants</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Event</th>
+                    <th>Mode</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Arun Kumar</td>
+                    <td>arunkumar.it@gmail.com</td>
+                    <td>94440 12345</td>
+                    <td>Web Development</td>
+                    <td><strong>Online</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>Support Email: <strong>support.techgenesis@adroit.edu.in</strong> | Help Desk: <strong>+91 44 2250 1234</strong></p>
+        <p>&copy; 2026 AdrolT Technologies Innovative Solutions Pvt LTD. All Rights Reserved.</p>
+    </footer>
+</div>
+
+<script>
+    function submitForm() {
+        const name = document.getElementById('name').value;
+        if(name === "") {
+            alert("Please fill out the name field!");
+        } else {
+            alert("Registration Successful for " + name + "! Check your email for the Online link.");
+        }
+    }
+</script>
+
+</body> 
+</html>
+/* General Body Enhancements */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container Polish */
+.container {
+    border-top: 8px solid #007bff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+/* Form Input Focus Effects */
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+input[type="tel"]:focus, 
+select:focus, 
+textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+    background-color: #fff;
+}
+
+/* Better Fieldset Styling */
+fieldset {
+    background-color: #fafafa;
+    border: 1px solid #eaeaea;
+    transition: all 0.3s ease;
+}
+
+fieldset:hover {
+    border-color: #007bff;
+    background-color: #ffffff;
+}
+
+legend {
+    background: #007bff;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Table Modernization */
+table {
+    border-radius: 8px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f7ff;
+}
+
+/* Button Animations */
+button {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-submit:active, .btn-reset:active {
+    transform: translateY(2px);
+    box-shadow: none;
+}
+
+/* Checkbox Alignment */
+.form-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Initialize Constants and State
+    const regForm = document.getElementById('regForm');
+    const tableBody = document.querySelector('#participantSection table tbody');
+    const phoneInput = document.getElementById('phone');
+    const btnSubmit = document.querySelector('.btn-submit');
+
+    // Load existing data from storage on startup
+    loadFromStorage();
+
+    // 2. Real-time Input Formatting (Phone Number)
+    phoneInput.addEventListener('input', (e) => {
+        // Removes non-digits and formats: +XX XXXXX XXXXX
+        let digits = e.target.value.replace(/\D/g, '');
+        if (digits.length > 0) {
+            if (digits.length <= 2) e.target.value = +${digits};
+            else if (digits.length <= 7) e.target.value = +${digits.slice(0, 2)} ${digits.slice(2)};
+            else e.target.value = +${digits.slice(0, 2)} ${digits.slice(2, 7)} ${digits.slice(7, 12)};
+        }
+    });
+
+    // 3. Main Submission Logic (Attached to window for HTML onclick compatibility)
+    window.submitForm = async function() {
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const workshop = document.getElementById('workshop').options[document.getElementById('workshop').selectedIndex].text;
+        const mode = document.querySelector('input[name="mode"]:checked').value;
+        const isDeclared = document.getElementById('declare').checked;
+
+        // --- Advanced Validation ---
+        if (!name || !email || phone.length < 10) {
+            showNotification("Please fill all required fields correctly.", "error");
+            return;
+        }
+
+        if (!/^\S+@\S+\.\S+$/.test(email)) {
+            showNotification("Invalid email format.", "error");
+            return;
+        }
+
+        if (!isDeclared) {
+            showNotification("Please accept the declaration.", "error");
+            return;
+        }
+
+        // --- UI Feedback: Loading State ---
+        const originalText = btnSubmit.innerText;
+        btnSubmit.disabled = true;
+        btnSubmit.innerText = "VERIFYING...";
+        btnSubmit.style.cursor = "not-allowed";
+
+        // Simulate API Latency (Asynchronous)
+        await new Promise(resolve => setTimeout(resolve, 1200));
+
+        // --- Data Processing ---
+        const participant = { name, email, phone, workshop, mode, id: TG-${Date.now().toString().slice(-4)} };
+        
+        appendToTable(participant, true); // True triggers the "New" highlight
+        saveToStorage(participant);
+        
+        // --- Finalize ---
+        alert(Successfully Registered!\nRegistration ID: ${participant.id}\nThank you, ${name}.);
+        
+        btnSubmit.disabled = false;
+        btnSubmit.innerText = originalText;
+        btnSubmit.style.cursor = "pointer";
+        regForm.reset();
+    };
+
+    // 4. Table Management Functions
+    function appendToTable(data, isNew = false) {
+        const row = tableBody.insertRow();
+        if (isNew) row.style.backgroundColor = "#d4edda"; // Light green highlight for new entry
+
+        row.innerHTML = `
+            <td>${data.name}</td>
+            <td>${data.email}</td>
+            <td>${data.phone}</td>
+            <td>${data.workshop}</td>
+            <td><strong>${data.mode}</strong></td>
+        `;
+
+        // Fade the highlight out after 3 seconds
+        if (isNew) {
+            setTimeout(() => {
+                row.style.transition = "background-color 1.5s ease";
+                row.style.backgroundColor = "transparent";
+            }, 2000);
+        }
+    }
+
+    // 5. Persistent Storage Logic
+    function saveToStorage(obj) {
+        let list = JSON.parse(localStorage.getItem('tg2026_users')) || [];
+        list.push(obj);
+        localStorage.setItem('tg2026_users', JSON.stringify(list));
+    }
+
+    function loadFromStorage() {
+        let list = JSON.parse(localStorage.getItem('tg2026_users')) || [];
+        list.forEach(item => appendToTable(item));
+    }
+
+    // Helper for non-intrusive logging (can be expanded to custom UI toasts)
+    function showNotification(msg, type) {
+        console.log([${type.toUpperCase()}] ${msg});
+        alert(msg);
+    }
+});
